@@ -1,6 +1,6 @@
 cask "kicad-quicklook" do
   version "0.1"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "ccbcf1c1643a68362021e5e3ba825e8609ac6604c387fe039c67d554b351c632"
 
   url "https://github.com/tomridl/homebrew-tap/releases/download/kicad-quicklook-v#{version}/KiCadInspector-#{version}.zip"
   name "KiCad Quick Look"
